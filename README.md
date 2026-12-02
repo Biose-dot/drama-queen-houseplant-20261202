@@ -1,0 +1,3 @@
+[![Drama Queen Houseplant](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3.svg)](https://make.fun/competitions/u-adzinsyariif-drama-queen-houseplant-8e43dba3)
+[![Rank](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3/Biose-dot/drama-queen-houseplant-20261202/rank.svg)](https://make.fun/competitions/u-adzinsyariif-drama-queen-houseplant-8e43dba3)
+[![Reward](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3/Biose-dot/drama-queen-houseplant-20261202/reward.svg)](https://make.fun/competitions/u-adzinsyariif-drama-queen-houseplant-8e43dba3)
